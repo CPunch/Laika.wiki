@@ -4,6 +4,6 @@ Laika is a RAT (Remote Access Toolkit). Specifically the only feature Laika prov
 
 Learn from it! Laika exists to be hacked on, make an obfuscated build and try dumping strings from the end result. Play as the research analyst whose job it is to take this malware sample apart. This project is for learning how modern malware evade antivirus & make the research analyst's job difficult. 
 
-### Overview of the wiki
+## Overview of the wiki
 
-- [Compiling](/CPunch/Laika/wiki/Compiling)
+- [Compiling](Compiling)
