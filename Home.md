@@ -6,4 +6,4 @@ Learn from it! Laika exists to be hacked on, make an obfuscated build and try du
 
 ### Overview of the wiki
 
-- [Compiling](/Compiling)
+- [Compiling](/CPunch/Laika/wiki/Compiling)
