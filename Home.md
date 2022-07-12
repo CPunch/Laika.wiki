@@ -7,3 +7,5 @@ Learn from it! Laika exists to be hacked on, make an obfuscated build and try du
 ## Overview of the wiki
 
 - [Compiling](Compiling)
+- [Networking(Networking-library)
+- [Obfuscation](Obfuscation-methods)
