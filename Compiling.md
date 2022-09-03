@@ -1,4 +1,4 @@
-Laika uses CMake as it's build system and provides several definitions for your to mess around with.
+Laika uses CMake as it's build system and provides several definitions for you to mess around with.
 
 | Definition        | Description                             | Example                                                                           |
 | ----------------- | -------------------------------------   | --------------------------------------------------------------------------------- |
