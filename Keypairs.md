@@ -5,7 +5,7 @@ There is a default keypair used for testing/"first build" purposes. They're defi
 - LAIKA_PUBKEY : `"40d5534aca77d1f5ec2bbe79dd9d0f52a78148918f95814404cefe97c34c5c27"`
 - LAIKA_PRIVKEY : `"90305aa77023d1c1e03265c3b6af046eb58d6ec8ba650b0dffed01379feab8cc"`
 
-Please do ***NOT*** deploy public-facing cnc server's with these. Since the keys are public in these docs, anyone can trivially connect and deploy commands.
+Please do ***NOT*** deploy public-facing cnc servers with these. Since the keys are public in these docs, anyone can trivially connect and deploy commands.
 
 ## Generating keypairs
 
