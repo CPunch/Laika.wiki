@@ -1,4 +1,4 @@
-Laika uses several fairly common obfuscation techniques.
+Laika uses several fairly common obfuscation techniques. (Enabled by passing `-DLAIKA_OBFUSCATE=On` to cmake)
 
 ## VM boxes, string obfuscations
 
